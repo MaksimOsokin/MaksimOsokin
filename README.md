@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="Maksim Li — Project explorer · Building for people" width="100%" />
+  <img src="./assets/intro.gif" alt="Hi there! I'm Maksim Li" width="100%" />
 </div>
 
 <p align="center">

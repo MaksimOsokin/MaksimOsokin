@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/intro.gif" alt="Hi there! I'm Maksim Li" width="100%" />
+  <img src="./assets/intro.gif" alt="Привет! Я Максим Ли" width="100%" />
 </div>
 
 <p align="center">
@@ -8,28 +8,28 @@
 
 ---
 
-## :book: 𝙰𝚋𝚘𝚞𝚝 𝙼𝚎
+## :book: Обо мне
 
-- 🖥 **Project explorer** — I build tools for myself and people close in spirit.
-- 🤖 **AI & automation** — tools built for a real task.
-- 🛡 **Cybersecurity** — vulnerabilities, threats, network protection.
-- ⚡ **Personal effectiveness** — more decisions, less noise.
-- 🧩 **Principle** — remove the noise, look at the motivation, give something that can be applied immediately.
+- 🖥 **Исследователь проектов** — делаю инструменты для себя и близких по духу людей.
+- 🤖 **AI и автоматизация** — инструменты под реальную задачу, а не ради технологии.
+- 🛡 **Кибербезопасность** — уязвимости, угрозы, защита сети.
+- ⚡ **Личная эффективность** — больше решений, меньше шума.
+- 🧩 **Принцип** — убрать шум, понять мотивацию, дать то, что можно применить сразу.
 
-## ⬆ 𝚆𝚑𝚊𝚝 𝙸'𝚖 𝚞𝚙 𝚝𝚘
+## ⬆ Чем занимаюсь
 
 ```yaml
-exploring:
-  - AI agents and automation
-  - network security and threat analysis
-building:
-  - tools that remove routine
-  - small projects for myself and kindred spirits
-principle:
-  - less noise, more decisions
+исследую:
+  - AI-агенты и автоматизация
+  - сетевая безопасность и анализ угроз
+делаю:
+  - инструменты, которые убирают рутину
+  - небольшие проекты для себя и близких по духу
+принцип:
+  - меньше шума, больше решений
 ```
 
-## 🛠 𝚃𝚎𝚌𝚑 𝚂𝚝𝚊𝚌𝚔
+## 🛠 Стек
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -40,7 +40,7 @@ principle:
   <img src="https://img.shields.io/badge/Cybersecurity-0F172A?style=for-the-badge&logo=shield&logoColor=white" alt="Cybersecurity" />
 </p>
 
-## 📊 𝙶𝚒𝚝𝙷𝚞𝚋 𝚂𝚝𝚊𝚝𝚜
+## 📊 Статистика GitHub
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mark-LIWork&theme=tokyonight" alt="Profile details" />
@@ -53,20 +53,20 @@ principle:
 
 ---
 
-## Кратко
+## In short
 
-**Исследователь проектов · Разработка для людей**
+**Project explorer · Building for people**
 
-Исследую проекты и делаю инструменты для себя и близких по духу людей. Уничтожаю рутину и превращаю будни в увлекательное приключение.
+I explore projects and build tools for myself and kindred spirits. I remove routine and turn everyday life into an adventure.
 
-- **AI и автоматизация** — инструменты под реальную задачу.
-- **Кибербезопасность** — уязвимости, угрозы, защита сети.
-- **Личная эффективность** — больше решений, меньше шума.
+- **AI & automation** — tools built for a real task.
+- **Cybersecurity** — vulnerabilities, threats, network protection.
+- **Personal effectiveness** — more decisions, less noise.
 
-**Стек:** Python · Jupyter · Linux · Git · SQL · сетевая безопасность · техническая документация
+**Stack:** Python · Jupyter · Linux · Git · SQL · network security · technical writing
 
-**Принцип:** убрать шум, смотреть на мотивацию, давать то, что можно применить сразу.
+**Principle:** remove the noise, look at the motivation, ship something you can use right away.
 
 ---
 
-*Пишу на русском по умолчанию · Russian by default, English on request*
+*Русский по умолчанию · Russian by default, English on request*

@@ -43,12 +43,12 @@ principle:
 ## 📊 𝙶𝚒𝚝𝙷𝚞𝚋 𝚂𝚝𝚊𝚝𝚜
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mark-LIWork&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mark-LIWork&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mark-LIWork&theme=tokyonight" alt="Profile details" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Mark-LIWork&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mark-LIWork&theme=tokyonight" alt="Repos per language" height="165" />
+  <img src="https://streak-stats.demolab.com?user=Mark-LIWork&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165" />
 </p>
 
 ---

@@ -37,6 +37,9 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
   <img src="https://img.shields.io/badge/Cybersecurity-0F172A?style=for-the-badge&logo=shield&logoColor=white" alt="Cybersecurity" />
 </p>
 
@@ -63,7 +66,7 @@ I explore projects and build tools for myself and kindred spirits. I remove rout
 - **Cybersecurity** — vulnerabilities, threats, network protection.
 - **Personal effectiveness** — more decisions, less noise.
 
-**Stack:** Python · Jupyter · Linux · Git · SQL · network security · technical writing
+**Stack:** Python · Jupyter · Linux · Git · SQL · HTML · CSS · R · network security · technical writing
 
 **Principle:** remove the noise, look at the motivation, ship something you can use right away.
 

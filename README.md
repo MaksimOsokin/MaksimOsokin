@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mark-LIWork&label=Profile%20views&color=00cf00&style=flat" alt="Profile views" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=MaksimOsokin.MaksimOsokin&left_text=Profile%20views&left_color=black&right_color=green" alt="Profile views" />
 </p>
 
 ---
@@ -43,12 +43,12 @@
 ## 📊 Статистика GitHub
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mark-LIWork&theme=tokyonight" alt="Profile details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MaksimOsokin&theme=tokyonight" alt="Profile details" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mark-LIWork&theme=tokyonight" alt="Repos per language" height="165" />
-  <img src="https://streak-stats.demolab.com?user=Mark-LIWork&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MaksimOsokin&theme=tokyonight" alt="Repos per language" height="165" />
+  <img src="https://streak-stats.demolab.com?user=MaksimOsokin&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165" />
 </p>
 
 ---
